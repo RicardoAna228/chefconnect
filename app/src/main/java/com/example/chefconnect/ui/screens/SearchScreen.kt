@@ -52,7 +52,7 @@ fun SearchScreen(
                     contentPadding = PaddingValues(16.dp)
                 ) {
                     items(state.meals.size) { index ->
-                        MealCard (meal = state.meals[index]) {
+                        MealCard(meal = state.meals[index]) {
                             onMealClick(state.meals[index].idMeal)
                         }
                     }
@@ -68,7 +68,7 @@ fun SearchScreen(
 }
 
 @Composable
-fun MealCard (meal: Meal, onClick: () -> Unit) {
+fun MealCard(meal: Meal, onClick: () -> Unit) {
     Card(
         modifier = Modifier
             .padding(8.dp)
@@ -78,15 +78,15 @@ fun MealCard (meal: Meal, onClick: () -> Unit) {
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             AsyncImage(
-                model = strMealThumb,
-                contentDescription = strMeal,
+                model = meal.strMealThumb,
+                contentDescription = meal.strMeal,
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(120.dp),
                 contentScale = ContentScale.Crop
             )
             Text(
-                text = strMeal,
+                text = meal.strMeal,
                 modifier = Modifier.padding(8.dp),
                 textAlign = TextAlign.Center,
                 style = MaterialTheme.typography.titleSmall

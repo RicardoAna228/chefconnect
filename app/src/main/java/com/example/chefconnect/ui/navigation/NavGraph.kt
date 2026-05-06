@@ -30,9 +30,6 @@ fun NavGraph() {
     val mealViewModel: MealViewModel = viewModel()
     val searchViewModel: SearchViewModel = viewModel()
 
-    // Manejo de deep link externo
-    val deepLinkIntent = navController
-        .getBackStackEntry("mealDetail/{mealId}")
     // El deep link ya se maneja con la definición de la ruta
 
     Scaffold(

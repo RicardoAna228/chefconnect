@@ -11,6 +11,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import com.example.chefconnect.ui.viewmodel.MealViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FavoritesScreen(viewModel: MealViewModel, onMealClick: (String) -> Unit) {
     val favoriteIds by viewModel.favoriteIds.collectAsState(initial = emptySet())

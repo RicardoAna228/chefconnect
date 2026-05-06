@@ -14,6 +14,7 @@ import coil.compose.AsyncImage
 import com.example.chefconnect.data.model.Meal
 import com.example.chefconnect.ui.viewmodel.MealViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MealDetailScreen(
     mealId: String,

@@ -22,6 +22,7 @@ import com.example.chefconnect.data.network.Category
 import com.example.chefconnect.ui.viewmodel.CategoryState
 import com.example.chefconnect.ui.viewmodel.MealViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CategoriesScreen(
     viewModel: MealViewModel,
